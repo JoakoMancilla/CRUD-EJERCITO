@@ -1,0 +1,21 @@
+{
+  "_id": 7567,
+  "identificacion": {
+    "Nombre": "Rex"
+  },
+  "operacion": {
+    "equipo": {
+      "arma": "Rifle DL-45",
+      "vehiculo": "AT-TE"
+    }
+  },
+  "registro": {
+    "detalle": {
+      "servicio": {
+        "rango": "Capitan",
+        "unidad": "Legion 501°",
+        "estado": "Activo"
+      }
+    }
+  }
+}
