@@ -44,8 +44,11 @@ Clonar el repositorio:
 git clone https://github.com/JoakoMancilla/CRUD-EJERCITO.git  
 cd CRUD-EJERCITO  
 
-Instalar dependencias:
-pip install termcolor beautifultable pymongo  
+### ¡¡LIBRERIAS A INSTALAR ANTES DE EJECUTAR EL PROGRAMA!!
+### pip install rich
+### pip install termcolor 
+### pip install blessed
+### pip install beautifulltable
 
 Asegurarse de tener **MongoDB** en ejecución (local o remoto).
 
